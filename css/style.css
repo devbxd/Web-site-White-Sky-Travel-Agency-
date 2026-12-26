@@ -516,6 +516,9 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
 .film h2{color:#fff;font-size:clamp(38px,5.6vw,76px);line-height:1.06;text-shadow:0 2px 40px rgba(10,14,20,.45)}
 .film h2 span{white-space:nowrap}
 .film p{margin-top:16px;max-width:32em;color:rgba(255,255,255,.9);font-size:clamp(16.5px,1.5vw,19px);text-shadow:0 1px 16px rgba(10,14,20,.6)}
+.film h2,.film p{transition:opacity .6s}
+.film::after{transition:opacity .6s}
+@media (min-width:641px){.film.intro h2,.film.intro p,.film.intro::after{opacity:0}}
 .film-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .film-toggle{position:absolute;right:var(--pad);bottom:clamp(40px,7vh,72px);width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:rgba(10,14,20,.35);color:#fff;display:grid;place-items:center;cursor:pointer}
 .film-toggle:hover{background:#fff;color:var(--ink)}

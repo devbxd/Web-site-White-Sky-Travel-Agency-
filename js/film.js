@@ -26,6 +26,10 @@
   }
 
   loop.muted = true;
+  /* the loop opens on "M&S Travel Agency presents": the headline waits until it has faded */
+  loop.addEventListener("timeupdate", function () {
+    banner.classList.toggle("intro", loop.currentTime < 2.2 || loop.currentTime > 22.2);
+  });
   loop.addEventListener("playing", function () { loop.classList.add("on"); });
   toggle.addEventListener("click", function () { stopped = !stopped; update(); });
   if ("IntersectionObserver" in window) {
