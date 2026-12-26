@@ -64,7 +64,7 @@
     if (theme) theme.content = "#0b241a";
 
     var tag = document.querySelector(".tl-tag");
-    if (tag) tag.innerHTML = '<a href="tel:+96598818699">Christmas is coming. Call us for our new offers</a>';
+    if (tag) tag.innerHTML = '<a href="tel:+96598818699">' + moment().head + '. Call us for our new offers</a>';
 
     var countdown = document.querySelector("[data-xm-count]");
     if (countdown) runCountdown(countdown, document.querySelector("[data-xm-head]"));

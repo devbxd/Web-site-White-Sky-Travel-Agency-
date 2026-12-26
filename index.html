@@ -42,6 +42,30 @@
   </nav>
 </header>
 
+<section class="film" id="film" aria-label="Our film">
+  <picture>
+    <source media="(max-width:640px)" srcset="assets/video/film-loop-m.jpg">
+    <img class="film-still" src="assets/video/film-loop.jpg" alt="Plane wing over the clouds at sunset" fetchpriority="high">
+  </picture>
+  <video class="film-loop" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <div class="wrap">
+    <h2>Make one day, <span>day one.</span></h2>
+    <p>Flights, hotels and visas, planned with you from Kuwait and Lebanon.</p>
+    <div class="film-actions">
+      <button type="button" class="btn btn-light" data-film-open><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg> Watch the film</button>
+      <a href="#plan" class="btn btn-ghost-light">Plan my trip</a>
+    </div>
+  </div>
+  <button type="button" class="film-toggle" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+</section>
+<dialog class="film-dialog" id="filmDialog" aria-label="White Sky and M&amp;S Travel Agency film">
+  <video controls playsinline preload="none" poster="assets/video/film-poster.jpg"></video>
+  <div class="film-bar">
+    <span>Music: &ldquo;Clear Skies&rdquo; by <a href="https://www.scottbuckley.com.au" target="_blank" rel="noopener">Scott Buckley</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, edited</span>
+    <button type="button" class="film-close">Close</button>
+  </div>
+</dialog>
+
 <section class="xm" id="xmas" aria-label="Christmas and New Year offers">
   <div class="xm-sticky">
     <img class="xm-shot" src="assets/season/scene-tree.webp" alt="Christmas trees lit up on fresh snow at night" loading="lazy">
@@ -295,5 +319,6 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/film.js"></script>
 </body>
 </html>

@@ -47,7 +47,7 @@
   var moving = false, stoppedAt = 0, lastWheel = 0;
 
   function stopY(p) {
-    if (p === 0) return 0;
+    if (p === 0) return stage.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(sticky).top);
     return stage.getBoundingClientRect().top + scrollY + p * travel();
   }
   function glideTo(y) {
@@ -65,6 +65,8 @@
   /* the scene to move to, or null when the page should simply scroll */
   function target(direction) {
     if (-stage.getBoundingClientRect().top > travel() + 2) return null;
+    /* still on the film banner above: let the page scroll */
+    if (stage.getBoundingClientRect().top > parseFloat(getComputedStyle(sticky).top) + 6) return null;
     var p = progress(), found = null;
     STOPS.forEach(function (stop) {
       if (direction > 0 && found === null && stop > p + 0.01) found = stop;
